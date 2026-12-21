@@ -288,10 +288,10 @@ elif page == "Daily Reflection":
                     "related_reflections": matches
                 }
 
+                
                 # Step 4: Generate LLM contextual insights
 
                 try:
-
                     contextual_analysis = generate_contextual_insights(
                         reflection,
                         emotions,
@@ -299,7 +299,6 @@ elif page == "Daily Reflection":
                     )
 
                 except Exception as e:
-
                     contextual_analysis = (
                         "Contextual analysis is currently "
                         "unavailable. Please check whether "
@@ -310,7 +309,7 @@ elif page == "Daily Reflection":
 
                 # Step 5: Save reflection to SQLite
 
-                    save_reflection(
+                save_reflection(
                     reflection,
                     emotions,
                     current_embedding
@@ -331,6 +330,7 @@ elif page == "Daily Reflection":
                 )
 
             st.success("Reflection saved successfully!")
+
 
     # Display analysis results
 
