@@ -25,6 +25,30 @@ storage local.
 - Automated unit testing
 - Synthetic demonstration dataset
 
+## Application Screenshots
+
+### Overview Dashboard
+
+![Overview Dashboard](screenshots/overview.jpeg)
+
+![Dashboard Metrics](screenshots/overview_1.jpeg)
+
+![Dashboard Details](screenshots/overview3.jpeg)
+
+### AI-Powered Daily Reflection
+
+![Daily Reflection](screenshots/daily.jpeg)
+
+### Historical Reflection Memory
+
+![Reflection History](screenshots/refelection.jpeg)
+
+### Emotion Trends
+
+![Emotion Trends](screenshots/trends.jpeg)
+
+---
+
 ## System Architecture
 
 ```mermaid
