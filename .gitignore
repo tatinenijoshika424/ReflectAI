@@ -1,0 +1,40 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private reflection database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Model files
+*.safetensors
+*.bin
+*.gguf
+
+# macOS files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Generated evaluation results
+evaluation_results.json
+evaluation_v1.json
+evaluation_v2.json
+evaluation_v3.json
+evaluation_unseen.json
