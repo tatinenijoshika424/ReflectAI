@@ -1,4 +1,3 @@
-
 [theme]
 primaryColor = "#2D8A65"
 backgroundColor = "#FFFFFF"
@@ -9,7 +8,7 @@ font = "sans serif"
 [server]
 headless = true
 address = "127.0.0.1"
-port = 8502
+# Use Streamlit default port 8501 (required by Community Cloud).
 
 [browser]
 gatherUsageStats = false
